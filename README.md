@@ -8,7 +8,9 @@
 
 <p align="center"><a href="https://ctrlall.app"><strong>Download for Mac at ctrlall.app →</strong></a></p>
 
-ctrl+all brings your teammates into the same coding-agent session. Run Claude Code or Codex on your Mac. Pair each teammate's phone, give them a role, and watch, steer and answer supported approvals together. Use the agent accounts you already pay for.
+ctrl+all brings your teammates into the same coding-agent session. Run Claude Code or Codex on your Mac. Invite each teammate with a role, then watch, steer and answer approvals together. Use the agent accounts you already pay for.
+
+**What changed in each version:** read the [release notes](https://github.com/namangoyal3/ctrlall-releases/releases).
 
 ## Stop handing over prompts. Start working together.
 
@@ -16,7 +18,7 @@ Remote teamwork should not mean another call, a screen share, and a long explana
 
 | Watch together | Steer together | Approve with a role |
 | :--- | :--- | :--- |
-| Follow the same chat, tool output and diffs from paired phones. | Send a task, redirect a running turn, or queue the next message. | Owners and operators answer supported requests. Viewers follow without controlling the agent. |
+| Follow the same chat, tool output and diffs from any phone. A watch link opens in a browser, with nothing to install. | Send a task, redirect a running turn, or queue the next message. | **Can work** sends tasks and answers approvals. **Can watch** follows and does not control the agent. The owner manages people. |
 
 **Your Mac runs the agents. Your phones are windows into the work.** The Mac must stay awake and online. ctrl+all does not provide model access or add per-token charges.
 
@@ -24,19 +26,22 @@ Remote teamwork should not mean another call, a screen share, and a long explana
 
 1. **Get the Mac app from [ctrlall.app](https://ctrlall.app).** The website is the download starting point.
 2. **Start one real task.** Choose a project and an available Claude Code or Codex installation. Sign in to your agent vendor if needed.
-3. **Pair your phone.** Scan the QR code, open the link in your browser, and approve the device on the Mac.
-4. **Bring someone in.** Give a teammate their own paired phone and a role. Watch the same work, send guidance, and try a supported approval.
+3. **Pair your phone.** Scan the QR code with the [iPhone app](https://apps.apple.com/app/id6833247282) or in your phone browser, and approve the device on the Mac.
+4. **Bring someone in.** Send an invite link and give the teammate a role. Watch the same work, send guidance, and answer an approval together.
 
-You need macOS 14.5 or later, an Apple silicon or Intel Mac, and an installed agent CLI with your own vendor account. The phone client runs in a browser; scanning the QR does not install a native app. On iPhone, adding it to the Home Screen is a separate Safari action.
+You need macOS 14.5 or later, an Apple silicon or Intel Mac, and an installed agent CLI with your own vendor account. On iPhone, use the app or Safari. On Android, use Chrome: the Android app is coming soon.
 
 ## What's available, and what isn't
 
-| Available today | Not a promise in the public app |
+| Available today | Preview, or not available yet |
 | :--- | :--- |
-| Shared chats through individually paired phones; owner, operator and viewer roles | One-click public session join links and live presence |
-| Claude Code and Codex; other engine adapters are experimental | Identical support and permissions across every engine |
-| Phone chat, steering, and supported permission/question cards | Automatic Google-verified names on every prompt |
-| Goals, routines, project memory, and git review from paired devices | A public native iPhone + Apple Watch companion download |
+| Shared chats with roles, invite links and watch links | Automatic, which picks the agent for each message (Preview, off by default) |
+| Full support for Claude Code and Codex; basic support for OpenCode, Copilot, Grok, Kimi, Hermes and Ollama | Skills marketplace (coming soon) |
+| An iPhone app, and any phone browser | Android app (coming soon) and Apple Watch shortcuts (Preview, manual setup) |
+| Bots in a chat, and agent rooms that link chats on one Mac | Agent rooms between two Macs |
+| Goals, routines, project terminals and git review | Paid Team plan (coming soon) |
+
+The Mac app is free, and so is a connection server that you run yourself. Pro is the connection server that we run for you. See [pricing](https://ctrlall.app/pricing).
 
 The hero above is a product preview, not evidence that every planned feature is released. Features on the main development branch can arrive before a signed public app update. Permission mode, device role and engine support still apply; multiplayer does not bypass them.
 
@@ -63,7 +68,7 @@ If you still use a beta from before 1.0.0, get the current installer through the
 
 Always open ctrl+all from the Applications folder. A copy that runs from the DMG cannot update.
 
-The app checks this repository for a newer version. When one is ready, the sidebar shows "Update available". The app never restarts by itself, so an agent turn in progress is never cut off.
+The app checks this repository for a newer version. When one is ready, the sidebar shows "Update available". Click **Restart to update** when your work can pause. The app never restarts by itself, so an agent turn in progress is never cut off.
 
 Each update is signed. The app installs only an update that carries a valid signature from the ctrl+all release key.
 
@@ -91,7 +96,7 @@ Write to support@ctrlall.app. For a problem, run `ctrlall diagnose` first and at
 
 ## Terms
 
-Read `BETA-TERMS.md` in the release before you use ctrl+all. It says what the beta protects, what it does not, and what leaves your Mac.
+Read `BETA-TERMS.md` in the release before you use ctrl+all. It says what the app protects, what it does not, and what leaves your Mac.
 
 ## About this repository
 
